@@ -1,0 +1,70 @@
+name: Discord Webhook (Push -> Commit Link)
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  notify_discord:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Webhook for Push (Erebor, clean stats)
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          SHA_FULL: ${{ github.sha }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+
+          webhook = os.environ["DISCORD_WEBHOOK_URL"]
+          token   = os.environ["GH_TOKEN"]
+          repo    = os.environ["REPO"]
+          actor   = os.environ["ACTOR"]
+          sha     = os.environ["SHA_FULL"]
+          msg     = os.environ.get("COMMIT_MSG","").strip()
+
+          short_sha = sha[:7]
+          commit_url = f"https://github.com/{repo}/commit/{sha}"
+
+          # Fetch commit stats from GitHub API
+          api_url = f"https://api.github.com/repos/{repo}/commits/{sha}"
+          req = urllib.request.Request(
+              api_url,
+              headers={
+                  "Authorization": f"Bearer {token}",
+                  "Accept": "application/vnd.github+json",
+                  "User-Agent": "discord-webhook-action"
+              },
+          )
+          with urllib.request.urlopen(req) as r:
+              data = json.load(r)
+
+          additions = int(data.get("stats", {}).get("additions", 0) or 0)
+          deletions = int(data.get("stats", {}).get("deletions", 0) or 0)
+          total = additions + deletions
+
+          content = (
+              "📜 **The raven from Erebor brings news!**\n\n"
+              f"📦 **Repository:** <https://github.com/{repo}>\n"
+              f"✒️ **Author:** <https://github.com/{actor}>\n\n"
+              "📝 **What was changed:**\n"
+              f"{msg}\n\n"
+              f"⛏️ **{total} lines changed** (➕ {additions}  ➖ {deletions})\n\n"
+              f"📖 **Commit:** [{short_sha}]({commit_url})"
+          )
+
+          payload = json.dumps({"content": content}).encode("utf-8")
+          req2 = urllib.request.Request(
+              webhook,
+              data=payload,
+              headers={"Content-Type": "application/json", "User-Agent": "discord-webhook-action"},
+              method="POST",
+          )
+          with urllib.request.urlopen(req2):
+              pass
+          PY
