@@ -1,0 +1,11 @@
+{
+  "TextureModID": "lotr.shadofoftheeast",
+  "ItemDefName": "LOTR_MeleeWeapon_Mordor_Battleaxe",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.229882345,
+  "Rotation": 45.0,
+  "BladeStart": 0.296708375,
+  "BladeEnd": 0.670935333,
+  "MeleeWeaponType": 2
+}

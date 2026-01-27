@@ -1,0 +1,10 @@
+{
+  "TextureModID": "lotr.menofthewest",
+  "ItemDefName": "LOTR_MeleeWeapon_Gondor_SwordWarden",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.25176245,
+  "BladeStart": 0.0221552085,
+  "BladeEnd": 0.698892355,
+  "MeleeWeaponType": 6
+}

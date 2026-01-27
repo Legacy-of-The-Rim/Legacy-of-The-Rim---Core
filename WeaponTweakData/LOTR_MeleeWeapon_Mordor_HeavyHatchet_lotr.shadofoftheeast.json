@@ -1,0 +1,10 @@
+{
+  "TextureModID": "lotr.shadofoftheeast",
+  "ItemDefName": "LOTR_MeleeWeapon_Mordor_HeavyHatchet",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.144344613,
+  "BladeStart": 0.195132867,
+  "BladeEnd": 0.569359362,
+  "MeleeWeaponType": 16
+}

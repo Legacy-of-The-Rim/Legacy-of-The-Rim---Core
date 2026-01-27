@@ -1,0 +1,10 @@
+{
+  "TextureModID": "lotr.shadofoftheeast",
+  "ItemDefName": "LOTR_MeleeWeapon_Mordor_BroadGutterblade",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.315420061,
+  "BladeStart": 0.06682654,
+  "BladeEnd": 0.80458796,
+  "MeleeWeaponType": 6
+}

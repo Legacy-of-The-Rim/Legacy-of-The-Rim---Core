@@ -1,0 +1,10 @@
+{
+  "TextureModID": "lotr.menofthewest",
+  "ItemDefName": "LOTR_MeleeWeapon_Gondor_SwordCaptain",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.294035554,
+  "BladeStart": 0.08257817,
+  "BladeEnd": 0.7472307,
+  "MeleeWeaponType": 6
+}

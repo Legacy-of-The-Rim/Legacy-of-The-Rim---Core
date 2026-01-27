@@ -1,0 +1,10 @@
+{
+  "TextureModID": "lotr.shadofoftheeast",
+  "ItemDefName": "LOTR_MeleeWeapon_Mordor_WornGutterblade",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.229882836,
+  "BladeStart": 0.06682654,
+  "BladeEnd": 0.6976657,
+  "MeleeWeaponType": 6
+}
