@@ -72,6 +72,128 @@
 				<li>LOTR_HatedXenotype_Snaga</li>
 			</li>
 			<li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Acceptable</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Preferred</li>
+			</li>
+			<li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Acceptable</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Honorable</li>
+			</li>
+			<li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_DontCare</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_RespectedIfGuilty</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_Required</li>
+			</li>
+			<li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDiversity_Horrible</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDiversity_Disapproved</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDiversity_Standard</li>
+			</li>
+			<li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Nudity_Male_UncoveredGroinDisapproved</li>
+			</li>
+			<li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Nudity_Female_UncoveredGroinOrChestDisapproved</li>
+			</li>
+			<li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Blinding_Horrible</li>
+			</li>
+			<li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">OrganUse_HorribleSellOK</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">OrganUse_Acceptable</li>
+			</li>
+			<li>
+				<li MayRequire="VanillaExpanded.VMemesE">VME_Violence_Honorable</li>
+				<li MayRequire="VanillaExpanded.VMemesE">VME_Violence_Acceptable</li>
+			</li>
+		</requireOne>
+		<symbolPacks>
+			<li>
+				<ideoName>Nobility</ideoName>
+				<theme>nobility</theme>
+				<adjective>noble</adjective>
+				<member>subject</member>
+			</li>
+			<li>
+				<ideoName>Aristocracy</ideoName>
+				<theme>aristocracy</theme>
+				<adjective>aristocratic</adjective>
+				<member>subject</member>
+			</li>
+		</symbolPacks>
+	</MemeDef>
+
+	<MemeDef>
+		<defName>LOTR_ShadowOfTheEast</defName>
+		<label>shadow of the east</label>
+		<description>tbd</description>
+		<iconPath>UI/LOTR_ShadowOfTheEast</iconPath>
+		<groupDef>Misc</groupDef>
+		<impact>1</impact>
+		<worshipRoomLabel>Dark Dungeon</worshipRoomLabel>
+		<exclusionTags>
+			<li>VME_Work</li>
+		</exclusionTags>
+		<generalRules>
+			<rulesStrings>
+				<li>memeAdjective->shadow</li>
+				<li>memeAdjective->dark</li>
+				<li>memeAdjective->mordorian</li>
+				<li>memeHyphenPrefix->crude</li>
+				<li>memeConcept->slave</li>
+				<li>memeConcept->destroy</li>
+				<li>memeLeaderNoun->dark lord</li>
+				<li>memeMoralist->mouth of sauron</li>
+			</rulesStrings>
+		</generalRules>
+		<descriptionMaker>
+			<rules>
+				<rulesStrings>
+					<!-- theist myth -->
+					<li>creation(tag=meme_Aristocratic)        ->[deity0_name] saw that some of the [memberNamePlural] were more fit to rule than others, and spoke to them: "Why do you treat everyone equally? Some of you are born to be rulers, while others are born to be ruled".</li>
+					<li>episode(uses=1,tag=meme_Aristocratic)  ->[deity0_name] said to all the [memberNamePlural]: "Honour your leaders and treat them like my heralds on the mortal world, for they are more than mere men".</li>
+					<!-- theist founder -->
+					<li>intro(tag=meme_Aristocratic)           ->[memberNamePlural] built a regal [altarName] on the [place_summary] [place_name], a monument to [deity0_name]'s glory.</li>
+					<li>conflict(tag=meme_Aristocratic)        ->Constant peasant revolts threatened the existance of [deity0_name]'s temple, and the leaders of the [memberNamePlural] decided to pacify them.</li>
+					<li>founderJoin(tag=meme_Aristocratic)     ->[deity0_name] instructed [founderName] to put the peasants in their place, for they were theatening the lives of their betters.</li>
+					<li>victory(tag=meme_Aristocratic)         ->[founderName] crushed the peasant revolts, and his royal bloodline has been blessed ever since.</li>
+					<!-- ideological founder -->
+					<li>setup(tag=meme_Aristocratic)           ->Our founder [founderName] was a great sociologist, who saw the weak democratic systems in [founder_possessive] native world and found them incredibly inadequate. [founder_pronoun] chartered a private spaceship and left with hundreds of [founder_possessive] followers to create the ideal feudal society.</li>
+					<li>story(uses=1,tag=meme_Aristocratic)    ->[founderName]'s followers studied [founder_possessive] writings and created a social structure that has been stable for more than two hundred years.</li>
+					<!-- ideological lesson -->
+					<li>lessonIntro(tag=meme_Aristocratic)         ->In all my years ruling over the masses, I learned one lesson that stands over all:</li>
+					<li>lesson(tag=meme_Aristocratic)              ->some people are born to be rulers, while others are born to be ruled</li>
+					<li>lessonReinforcement(tag=meme_Aristocratic) ->And only by honouring and obeying our noblest aristocrats can we truly build a stable society.</li>
+					<!-- archist -->
+					<li>archistBasis(tag=meme_Aristocratic)    ->The archotechs are flawless. A perfect example of hierarchy where most live to serve the needs of the noble few.</li>
+					<li>archistFact(tag=meme_Aristocratic)     ->There is no ground for hesitation: only those truly subservient to their betters will be rewarded when the archotechs make themselves known to the rest of the Universe.</li>
+					<li>archistProphecy(tag=meme_Aristocratic) ->[inTheEnd], the archotechs will allow those of noble blood to ascend, but their servants will be allowed to serve them afterwards too.</li>
+					<!-- animist -->
+					<li>animistFact(tag=meme_Aristocratic)     ->The spirits value those of pure blood above the rest, for those who can command others in life are also proving the strength of their spirit.</li>
+					<!-- serketist -->
+					<li>serketistProphecy(tag=meme_Aristocratic)->As ants and bees have their queens and their drones, so shall we organize our societies: one of noble blood reigning supreme over his or her subjects.</li>
+					<!-- eldritch / chthonian -->
+					<li>chthonianProphecy(tag=meme_Aristocratic)->Our leaders of noble blood will protect us and shield us from the cosmic insanity of these terrible beings. Only by obeying them can we hope to stay sane.</li>
+					<!-- esoteric -->
+					<li>esotericismProphecy(tag=meme_Aristocratic)->The noble blood of our leaders will allow them to see beyond the veil. Secrets that are to be forever hidden from their humble servants.</li>
+					<!-- eschatologism -->
+					<li>eschatologismFact(tag=meme_Aristocratic)->We shall name our leader the Prince of Lies. The one who brings the end of all things.</li>
+					<!-- corporate -->
+					<li>introMemo(tag=meme_Aristocratic)->Remember that those of noble blood have vacation time privileges. Yes, I understand that some of you would like to take a vacation in August, and that you may have two children and it's hard to find a good daycare in that month, but your lack of aristocratic lineage means you will have to adapt to the current situation.</li>
+					<!-- alienist -->
+					<li>alienistProphecy(tag=tag=meme_Aristocratic)->We will create wondrous royal menageries with all of these creatures, a veritable display of our power and might.</li>
+				</rulesStrings>
+			</rules>
+		</descriptionMaker>
+		<requireOne>
+			<li>
+				<li>VME_Power_Desired</li>
+				<li>VME_Power_Preferred</li>
+			</li>
+			<li>
+				<li>LOTR_HatedXenotype_Baseliner</li>
+			</li>
+			<li>
 				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Abhorrent</li>
 			</li>
 			<li>

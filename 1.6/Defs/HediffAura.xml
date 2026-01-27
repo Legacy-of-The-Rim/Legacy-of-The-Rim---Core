@@ -1,0 +1,142 @@
+<Defs>
+
+
+	<!-- MEN  -->
+	<HediffDef>
+		<defName>LOTR_Men_InspiringAura</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<label>banner bearer</label>
+		<description>This warrior bears the banner of Gondor, white upon sable, a memory of Númenor and the oath of the West. Where the banner stands, hearts are steadied and hands do not falter. To fall beneath it is shame; to stand beneath it is duty.</description>
+		<initialSeverity>1</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="GW40kHediffAura.HediffCompProperties_AuraAndMote">
+				<!-- <allyOrNeutralHediff>GW40k_SS_InspiringAura_Reciever</allyOrNeutralHediff> -->
+				<!-- <hostileHediff>GW40k_SS_InspiringAura_Reciever</hostileHediff> -->
+				<ownerFactionHediff>LOTR_Men_InspiringAura_Reciever</ownerFactionHediff>
+				<affectWearer>false</affectWearer>
+				<severityPerTrigger>1</severityPerTrigger>
+				<tickInterval>120</tickInterval>
+				<radius>5</radius>
+				<mote>LOTR_MenInspiringAura</mote>
+				<uiIconEnabled>UI/LOTR_ShieldOfTheWest</uiIconEnabled>
+				<uiIconDisabled>UI/LOTR_ShieldOfTheWest</uiIconDisabled>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>1</minSeverity>
+			</li>
+		</stages>
+	</HediffDef>
+	
+	<HediffDef>
+		<defName>LOTR_Men_InspiringAura_Reciever</defName>
+		<label>inspiring effect</label>
+		<description>The banner is near. Old oaths stir in the blood, and the weight of fear lessens. Each step is taken with purpose, each blow with resolve, for the West still stands.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(85, 196, 109)</defaultLabelColor>
+		<initialSeverity>1</initialSeverity>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<showRemainingTime>true</showRemainingTime>
+				<disappearsAfterTicks>2500</disappearsAfterTicks>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<statFactors>
+					<MoveSpeed>1.3</MoveSpeed>
+					<ShootingAccuracyPawn>1.3</ShootingAccuracyPawn>
+					<RestFallRateFactor>1.2</RestFallRateFactor>
+					<MeleeWeapon_CooldownMultiplier>1.2</MeleeWeapon_CooldownMultiplier>
+				</statFactors>
+			</li>
+		</stages>
+	</HediffDef>
+
+
+	<!-- ORCS -->
+
+	<HediffDef>
+		<defName>LOTR_Orcs_InspiringAura</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<label>banner-bearer of the Eye</label>
+		<description>This creature carries the mark of the Dark Lord, blackened by ash and blood. The banner is not raised to inspire, but to remind — that the Eye is ever watching, and that there is no mercy in flight.</description>
+		<initialSeverity>1</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="GW40kHediffAura.HediffCompProperties_AuraAndMote">
+				<!-- <allyOrNeutralHediff>GW40k_SS_InspiringAura_Reciever</allyOrNeutralHediff> -->
+				<hostileHediff>LOTR_Orcs_InspiringAura_Reciever_Enemy</hostileHediff>
+				<ownerFactionHediff>LOTR_Orcs_InspiringAura_Reciever</ownerFactionHediff>
+				<affectWearer>false</affectWearer>
+				<severityPerTrigger>1</severityPerTrigger>
+				<tickInterval>120</tickInterval>
+				<radius>5</radius>
+				<mote>LOTR_OrcInspiringAura</mote>
+				<uiIconEnabled>UI/LOTR_ShadowOfTheEast</uiIconEnabled>
+				<uiIconDisabled>UI/LOTR_ShadowOfTheEast</uiIconDisabled>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>1</minSeverity>
+			</li>
+		</stages>
+	</HediffDef>
+	
+	<HediffDef>
+		<defName>LOTR_Orcs_InspiringAura_Reciever</defName>
+		<label>dread of the Eye</label>
+		<description>The banner is near. Pain is dulled, fear is driven inward, and obedience sharpens the will. To falter is to invite punishment greater than death.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(85, 196, 109)</defaultLabelColor>
+		<initialSeverity>1</initialSeverity>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<showRemainingTime>true</showRemainingTime>
+				<disappearsAfterTicks>800</disappearsAfterTicks>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<statFactors>
+					<MoveSpeed>1.1</MoveSpeed>
+					<RestFallRateFactor>1.2</RestFallRateFactor>
+					<MeleeWeapon_CooldownMultiplier>1.3</MeleeWeapon_CooldownMultiplier>
+					<StaggerDurationFactor>0.9</StaggerDurationFactor>
+					<PainShockThreshold>1.1</PainShockThreshold>
+				</statFactors>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>LOTR_Orcs_InspiringAura_Reciever_Enemy</defName>
+		<label>dread of the Eye</label>
+		<description>The shadow of the banner falls upon you. Thoughts scatter, resolve wanes, and every heartbeat feels watched. The Eye has turned, and it does not look away.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(85, 196, 109)</defaultLabelColor>
+		<initialSeverity>1</initialSeverity>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<showRemainingTime>true</showRemainingTime>
+				<disappearsAfterTicks>800</disappearsAfterTicks>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<statFactors>
+					<MentalBreakThreshold>0.8</MentalBreakThreshold>
+				</statFactors>
+			</li>
+		</stages>
+	</HediffDef>
+	
+</Defs>
