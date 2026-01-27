@@ -65,11 +65,11 @@
 		</descriptionMaker>
 		<requireOne>
 			<li>
-				<li>VME_Power_Desired</li>
-				<li>VME_Power_Preferred</li>
+				<li MayRequire="VanillaExpanded.VMemesE">VME_Power_Desired</li>
+				<li MayRequire="VanillaExpanded.VMemesE">VME_Power_Preferred</li>
 			</li>
 			<li>
-				<li>LOTR_HatedXenotype_Snaga</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">LOTR_HatedXenotype_Snaga</li>
 			</li>
 			<li>
 				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Acceptable</li>
@@ -187,11 +187,11 @@
 		</descriptionMaker>
 		<requireOne>
 			<li>
-				<li>VME_Power_Desired</li>
-				<li>VME_Power_Preferred</li>
+				<li MayRequire="VanillaExpanded.VMemesE">VME_Power_Desired</li>
+				<li MayRequire="VanillaExpanded.VMemesE">VME_Power_Preferred</li>
 			</li>
 			<li>
-				<li>LOTR_HatedXenotype_Baseliner</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">LOTR_HatedXenotype_Baseliner</li>
 			</li>
 			<li>
 				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Abhorrent</li>
