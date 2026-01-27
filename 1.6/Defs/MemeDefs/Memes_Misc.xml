@@ -72,17 +72,21 @@
 				<li MayRequire="Ludeon.RimWorld.Ideology">LOTR_HatedXenotype_Snaga</li>
 			</li>
 			<li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Acceptable</li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Preferred</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Abhorrent</li>
 			</li>
 			<li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Acceptable</li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Honorable</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Abhorrent</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Horrible</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Disapproved</li>
 			</li>
 			<li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_HorribleIfInnocent</li>
 				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_DontCare</li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_RespectedIfGuilty</li>
 				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_Required</li>
+			</li>
+			<li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Lovin_SpouseOnly_Moderate</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Lovin_SpouseOnly_Mild</li>
 			</li>
 			<li>
 				<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDiversity_Horrible</li>
@@ -103,8 +107,10 @@
 				<li MayRequire="Ludeon.RimWorld.Ideology">OrganUse_Acceptable</li>
 			</li>
 			<li>
-				<li MayRequire="VanillaExpanded.VMemesE">VME_Violence_Honorable</li>
-				<li MayRequire="VanillaExpanded.VMemesE">VME_Violence_Acceptable</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Scarification_Horrible</li>
+			</li>
+			<li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Skullspike_Disapproved</li>
 			</li>
 		</requireOne>
 		<symbolPacks>
@@ -194,21 +200,17 @@
 				<li MayRequire="Ludeon.RimWorld.Ideology">LOTR_HatedXenotype_Baseliner</li>
 			</li>
 			<li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Abhorrent</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Acceptable</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Cannibalism_Preferred</li>
 			</li>
 			<li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Abhorrent</li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Horrible</li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Disapproved</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Acceptable</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Honorable</li>
 			</li>
 			<li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_HorribleIfInnocent</li>
 				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_DontCare</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_RespectedIfGuilty</li>
 				<li MayRequire="Ludeon.RimWorld.Ideology">Execution_Required</li>
-			</li>
-			<li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Lovin_SpouseOnly_Moderate</li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Lovin_SpouseOnly_Mild</li>
 			</li>
 			<li>
 				<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDiversity_Horrible</li>
@@ -229,10 +231,8 @@
 				<li MayRequire="Ludeon.RimWorld.Ideology">OrganUse_Acceptable</li>
 			</li>
 			<li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Scarification_Horrible</li>
-			</li>
-			<li>
-				<li MayRequire="Ludeon.RimWorld.Ideology">Skullspike_Disapproved</li>
+				<li MayRequire="VanillaExpanded.VMemesE">VME_Violence_Honorable</li>
+				<li MayRequire="VanillaExpanded.VMemesE">VME_Violence_Acceptable</li>
 			</li>
 		</requireOne>
 		<symbolPacks>
