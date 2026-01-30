@@ -132,7 +132,7 @@
 	<MemeDef>
 		<defName>LOTR_ShadowOfTheEast</defName>
 		<label>shadow of the east</label>
-		<description>tbd</description>
+		<description>Life is lived beneath a watching darkness. Strength is drawn from fear, obedience from suffering, and survival from cruelty. To be seen is to be judged; to falter is to be broken.</description>
 		<iconPath>UI/LOTR_ShadowOfTheEast</iconPath>
 		<groupDef>Misc</groupDef>
 		<impact>1</impact>
