@@ -3,7 +3,7 @@ name: Discord Webhook (Push -> Commit Link)
 on:
   push:
     branches:
-      - main
+      - main  # Only triggers on master branch
 
 jobs:
   notify_discord:
