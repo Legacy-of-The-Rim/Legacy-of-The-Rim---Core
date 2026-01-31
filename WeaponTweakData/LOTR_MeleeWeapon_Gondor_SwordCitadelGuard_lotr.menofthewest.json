@@ -1,0 +1,10 @@
+{
+  "TextureModID": "lotr.menofthewest",
+  "ItemDefName": "LOTR_MeleeWeapon_Gondor_SwordCitadelGuard",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.25176245,
+  "BladeStart": 0.0422960743,
+  "BladeEnd": 0.6787515,
+  "MeleeWeaponType": 6
+}

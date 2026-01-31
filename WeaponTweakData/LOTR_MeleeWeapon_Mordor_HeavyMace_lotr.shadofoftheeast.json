@@ -1,0 +1,11 @@
+{
+  "TextureModID": "lotr.shadofoftheeast",
+  "ItemDefName": "LOTR_MeleeWeapon_Mordor_HeavyMace",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.0641526654,
+  "Rotation": 45.0,
+  "BladeStart": 0.253939778,
+  "BladeEnd": 0.6014359,
+  "MeleeWeaponType": 1
+}

@@ -1,0 +1,11 @@
+{
+  "TextureModID": "lotr.shadofoftheeast",
+  "ItemDefName": "LOTR_MeleeWeapon_Mordor_Knife",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.181767479,
+  "OffY": -0.0694994256,
+  "BladeStart": 0.104248896,
+  "BladeEnd": 0.542629,
+  "MeleeWeaponType": 48
+}

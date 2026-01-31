@@ -1,0 +1,10 @@
+{
+  "TextureModID": "lotr.menofthewest",
+  "ItemDefName": "LOTR_MeleeWeapon_Gondor_SwordGeneral",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.259818733,
+  "BladeStart": 0.0624373071,
+  "BladeEnd": 0.7150053,
+  "MeleeWeaponType": 6
+}

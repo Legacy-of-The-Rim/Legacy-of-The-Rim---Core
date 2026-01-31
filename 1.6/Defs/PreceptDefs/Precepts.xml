@@ -8,7 +8,7 @@
     <iconPath>UI/LOTR_HatedXenotype</iconPath>
   </IssueDef>
 
-  <PreceptDef>
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
     <defName>LOTR_HatedXenotype</defName>
     <issue>LOTR_HatedXenotypes</issue>
     <label>hated</label>
@@ -54,7 +54,7 @@
     </stages>
   </ThoughtDef>
 
-  <PreceptDef>
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
     <defName>LOTR_HatedXenotype_Snaga</defName>
     <issue>LOTR_HatedXenotypes</issue>
     <label>hated (Snaga)</label>
@@ -104,7 +104,7 @@
     </stages>
   </ThoughtDef>
 
-  <PreceptDef>
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
     <defName>LOTR_HatedXenotype_Baseliner</defName>
     <issue>LOTR_HatedXenotypes</issue>
     <label>hated (baseliner)</label>

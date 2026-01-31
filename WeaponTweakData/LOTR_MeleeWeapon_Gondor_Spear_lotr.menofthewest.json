@@ -1,0 +1,14 @@
+{
+  "TextureModID": "lotr.menofthewest",
+  "ItemDefName": "LOTR_MeleeWeapon_Gondor_Spear",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.310073316,
+  "OffY": 0.00201434456,
+  "Rotation": 45.0,
+  "ScaleX": 1.25,
+  "ScaleY": 1.25,
+  "BladeStart": 0.69231987,
+  "BladeEnd": 1.141392,
+  "MeleeWeaponType": 6
+}
